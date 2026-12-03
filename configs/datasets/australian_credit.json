@@ -1,0 +1,40 @@
+
+{
+  "name": "australian_credit",
+  "path": "data/australian_credit/australian.dat",
+  "format": "csv",
+  "header": null,
+  "separator": "\\s+",
+  "column_names": [
+    "feature_1",
+    "feature_2",
+    "feature_3",
+    "feature_4",
+    "feature_5",
+    "feature_6",
+    "feature_7",
+    "feature_8",
+    "feature_9",
+    "feature_10",
+    "feature_11",
+    "feature_12",
+    "feature_13",
+    "feature_14",
+    "target"
+  ],
+  "target_column": "target",
+  "positive_class": "1",
+  "negative_class": "0",
+  "categorical_columns": [
+    "feature_1",
+    "feature_4",
+    "feature_5",
+    "feature_6",
+    "feature_8",
+    "feature_9",
+    "feature_11",
+    "feature_12"
+  ],
+  "drop_columns": [],
+  "description": "UCI Statlog Australian Credit Approval dataset: 690 observations, 14 features, binary classification."
+}
