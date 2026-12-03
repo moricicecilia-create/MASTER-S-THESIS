@@ -1,0 +1,20 @@
+{
+  "name": "heart_failure",
+  "path": "data/heart_failure/heart_failure_clinical_records_dataset.csv",
+  "format": "csv",
+  "header": 0,
+  "separator": ",",
+  "target_column": "DEATH_EVENT",
+  "positive_class": "1",
+  "negative_class": "0",
+  "categorical_columns": [
+    "anaemia",
+    "diabetes",
+    "high_blood_pressure",
+    "sex",
+    "smoking"
+  ],
+  "drop_columns": ["time"],
+  "duplicate_policy": "error",
+  "description": "UCI Heart Failure Clinical Records. Predict DEATH_EVENT using 11 baseline clinical features; exclude follow-up duration (time) to avoid potential temporal leakage."
+}
